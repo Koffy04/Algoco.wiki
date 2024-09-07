@@ -1,5 +1,7 @@
 # Pruebas algoritmos de ordenamientos
+
 Estas pruebas fueron generadas con el código de generador demuestras.
+
 * [Prueba2.txt](https://github.com/user-attachments/files/16913826/prueba2.txt)
 
 * [Prueba2_ordenada.txt](https://github.com/user-attachments/files/16913827/prueba2_ordenada.txt)
