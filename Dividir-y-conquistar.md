@@ -1,1 +1,1 @@
-Welcome to the Algoco wiki!
+Aqui encontraras todos los codigos utilizados para realizar el informe!
