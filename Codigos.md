@@ -1,4 +1,4 @@
-#Algoritmos de ordenamientos
+# Algoritmos de ordenamientos
 * [Generador de muestras desordenadas](Gen_Muestras.c++)
 * [Generador de muestras ordenadas](Gen_Muestras_ord.cpp)
 * [Bubble sort](bubble_sort.cpp)
