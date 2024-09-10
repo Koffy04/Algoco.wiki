@@ -2,3 +2,4 @@ Aquí encontraras todos los códigos y pruebas utilizadas para realizar el infor
 Leer atentamente antes de usar:
 * [Codigos](https://github.com/Koffy04/Algoco/wiki/Codigos)
 * [Pruebas de ordenamiento](https://github.com/Koffy04/Algoco/wiki/Pruebas.txt)
+* [Comentarios](https://github.com/Koffy04/Algoco/wiki/Comentarios)
