@@ -12,4 +12,4 @@ Estas pruebas fueron generadas con el código de generador demuestras.
 
 
 Prueba 3 y prueba 3 ordenadas no se encuentran disponibles para subir, ya que el archivo es demasiado pesado, (82 y 40 MB) respectivamente.
-Sin embargo si se puede generar una prueba 3 y prueba 3 ordenadas, (con el código que esta en el apartado de [códigos](https://github.com/Koffy04/Algoco/wiki/Codigos) y modificando los valores de ambos en la *de distribucion* pueden generar distintos archivos de pruebas)
+Sin embargo si se puede generar una prueba 3 y prueba 3 ordenadas, (con el código que esta en el apartado de [códigos](https://github.com/Koffy04/Algoco/wiki/Codigos) y modificando los valores de ambos en la *de distribución* pueden generar distintos archivos de pruebas)
