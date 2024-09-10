@@ -7,8 +7,8 @@ Para modificar los valores en generadores de muestras, por favor modificar los r
 * [Generador de muestras ordenadas](https://github.com/Koffy04/Algoco/blob/main/Gen_Muestras_ord.cpp)
 
 Para modificar los archivos y realizar pruebas por favor modificar la linea que tenga ifstream.
-* [Bubble sort](https://github.com/Koffy04/Algoco/blob/main/bubble_sort.cpp)
-* [Merge sort](https://github.com/Koffy04/Algoco/blob/main/merge_sort.cpp)
-* [Quick sort](https://github.com/Koffy04/Algoco/blob/main/quick_sort.cpp)
-* [Library sort](https://github.com/Koffy04/Algoco/blob/main/lib_sort.cpp)
+* [Bubble sort](https://github.com/Koffy04/Algoco/blob/main/ordenamiento/bubble_sort.cpp)
+* [Merge sort](https://github.com/Koffy04/Algoco/blob/main/ordenamiento/merge_sort.cpp)
+* [Quick sort](https://github.com/Koffy04/Algoco/blob/main/ordenamiento/quick_sort.cpp)
+* [Library sort](https://github.com/Koffy04/Algoco/blob/main/ordenamiento/lib_sort.cpp)
 
