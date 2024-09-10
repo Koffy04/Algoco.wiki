@@ -7,6 +7,9 @@ Estas pruebas fueron generadas con el código de generador demuestras de matrice
 [matriz3.txt](https://github.com/user-attachments/files/16956012/matriz3.txt)
 
 Recordar que:
+
 Prueba 1 matricial: 100x100
+
 Prueba 2 matricial: 550x550
+
 Prueba 3 matricial: 950x950
