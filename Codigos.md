@@ -12,5 +12,4 @@ Para modificar los archivos y realizar pruebas por favor modificar la linea que 
 * [Quick sort](https://github.com/Koffy04/Algoco/blob/main/quick_sort.cpp)
 * [Library sort](https://github.com/Koffy04/Algoco/blob/main/lib_sort.cpp)
 
-## Comentarios
-[Reseña Library](https://github.com/Koffy04/Algoco/wiki/Library-sort)
+[Comentarios](https://github.com/Koffy04/Algoco/wiki/Library-sort)
