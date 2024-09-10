@@ -1,3 +1,20 @@
+Indice
+
+[Bubble sort](###Bubble-sort)
+
+[Merge sort](###Merge-sort)
+
+[Quick sort](###Quick-sort)
+
+[Library sort](###Lib-sort)
+
+### Bubble sort
+
+### Merge sort
+
+### Quick sort
+
+### Library sort
 C++ posee un sort un poco particular, si revisamos su implementación que dejo a continuación veremos distintas funciones, que finalmente son una mezcla de distintos sorts, entre ellos tenemos introsort, quicksort, heap sort. 
 Lo que nos permite analizar por partes ya que estos algoritmos siguen la estrategia de dividir y conquistar, para poder lograr efectividad y tiempo de espera, pero a cambio de esto el costo de uso es mayor.
 
