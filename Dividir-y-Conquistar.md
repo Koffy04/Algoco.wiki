@@ -2,4 +2,5 @@ Aquí encontraras todos los códigos, comentarios y pruebas utilizadas para real
 Leer atentamente antes de usar:
 * [Codigos](https://github.com/Koffy04/Algoco/wiki/Pruebas-Ordenamientos)
 * [Pruebas de ordenamiento](https://github.com/Koffy04/Algoco/wiki/Pruebas.txt)
+* [Pruebas Matriciales](https://github.com/Koffy04/Algoco/wiki/Pruebas-Matriciales)
 * [Comentarios](https://github.com/Koffy04/Algoco/wiki/Comentarios)
