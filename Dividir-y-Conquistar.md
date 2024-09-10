@@ -1,5 +1,5 @@
 Aquí encontraras todos los códigos, comentarios y pruebas utilizadas para realizar el informe!
 Leer atentamente antes de usar:
-* [Codigos](https://github.com/Koffy04/Algoco/wiki/Codigos)
+* [Codigos](https://github.com/Koffy04/Algoco/wiki/Pruebas-Ordenamientos)
 * [Pruebas de ordenamiento](https://github.com/Koffy04/Algoco/wiki/Pruebas.txt)
 * [Comentarios](https://github.com/Koffy04/Algoco/wiki/Comentarios)
