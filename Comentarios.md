@@ -6,7 +6,7 @@ Indice
 
 [Quick sort](###Quick-sort)
 
-[Library sort](###Lib-sort)
+[Library sort](https://github.com/Koffy04/Algoco/wiki/Comentarios#library-sort)
 
 ### Bubble sort
 
