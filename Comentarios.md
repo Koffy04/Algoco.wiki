@@ -1,12 +1,3 @@
-Indice
-
-[Bubble sort](#Bubble-sort)
-
-[Merge sort](#Merge-sort)
-
-[Quick sort](#Quick-sort)
-
-[Library sort](#library-sort)
 
 ### Bubble sort
 
