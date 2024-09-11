@@ -2,6 +2,7 @@
 ### Bubble sort
 
 Bubble sort se caracteriza por tener un tiempo de O(n^2) en el peor de los casos, lo que significa que a mayores datos y que estén desordenados más tiempo se va a demorar, su función principal para poder ordenar es verificar si el número que antecede a otro es mayor, si es así entonces intercambia los elementos.
+
 Su mejor caso tiene tiempo de O(n)
 
 Su peor caso tiene tiempo de O(n^2)
