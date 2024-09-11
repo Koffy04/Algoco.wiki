@@ -12,3 +12,8 @@ Para modificar los archivos y realizar pruebas por favor modificar la linea que 
 * [Quick sort](https://github.com/Koffy04/Algoco/blob/main/ordenamiento/quick_sort.cpp)
 * [Library sort](https://github.com/Koffy04/Algoco/blob/main/ordenamiento/lib_sort.cpp)
 
+# Algoritmos de Multiplicación 
+
+* [Generador de muestras](https://github.com/Koffy04/Algoco/blob/main/multiplicacion/Gen_matriz.c%2B%2B)
+* [Iterativo Cubico Tradicional](https://github.com/Koffy04/Algoco/blob/main/multiplicacion/cubico.c%2B%2B)
+* [Matriz transpuesta](https://github.com/Koffy04/Algoco/blob/main/multiplicacion/transponer.c%2B%2B)
